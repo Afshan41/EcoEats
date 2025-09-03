@@ -5,6 +5,8 @@
     margin: 0;
     scroll-behavior: smooth;
     box-sizing: border-box;
+    z-index: 5;
+    overflow:visible !important;
 }
 
 :root{
@@ -68,11 +70,6 @@ ul{
     position: relative;
 }
 
-.nav-item {
-    position: relative;
-    z-index: 10;
-}
-
 .nav-item ul{
     background-color: white !important;
     gap: 40px;
@@ -119,8 +116,10 @@ ul{
 }
 
 .hero-main{
+    position: relative;
     justify-content: center;
     flex-direction: column;
+    z-index: 1;
 }
 
 .contain-area{
@@ -416,7 +415,6 @@ section{
     gap: 20px;
     border: .1px solid grey;
     border-radius: 30px;
-    overflow: hidden;
     transition: all ease-in-out 1s !important;
 }
 

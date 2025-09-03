@@ -7,10 +7,9 @@
     .nav-main{
         overflow: initial;
     }
-
+    
     .nav-item{
         position: absolute;
-        background-color: #ffff;
         left: -100%;
         top: 100%;
         width: 100%;
@@ -355,6 +354,7 @@
     body{
         overflow-x: hidden !important;
     }
+    
     .btn{
         width: 100%;
         text-align: center;

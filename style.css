@@ -28,7 +28,7 @@
     align-items: center;
 }
 
-html{
+html,body{
     overflow-x: hidden !important;
 }
 
@@ -68,7 +68,13 @@ ul{
     position: relative;
 }
 
+.nav-item {
+    position: relative;
+    z-index: 10;
+}
+
 .nav-item ul{
+    background-color: white !important;
     gap: 40px;
 }
 

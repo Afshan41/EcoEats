@@ -1,0 +1,417 @@
+@media screen and (max-width:991px) {
+    .nav-toggle{
+        display: block;
+        margin-right: 20px;
+    }
+
+    .nav-main{
+        overflow: initial;
+    }
+
+    .nav-item{
+        position: absolute;
+        background-color: #ffff;
+        left: -100%;
+        top: 100%;
+        width: 100%;
+        padding-block: 20px;
+    }
+    
+    .nav-item.active{
+        left: 0;
+    }
+
+    .nav-item ul{
+        flex-direction: column;
+    }
+
+    .secondary-btn{
+        margin: 0;
+    }
+
+    .contain-area{
+        width: 100%;
+    }
+
+    .images {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .images img{
+        width: 200px;
+    }
+
+    .amazing-area{
+        flex-direction: column;
+    }
+
+    .amazing-contain h3{
+        text-align: center;
+        width: 100%;
+    }
+
+    .amazing-contain p{
+        width: 100%;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .min-contain h4{
+        text-align: center;
+    }
+
+    .amazing-images{
+        flex-direction: column;
+        height:auto;
+    }
+
+    .amazing-back-img{
+        background-size: 100%;
+        width: 300px;
+    }
+    
+    .amazing-image{
+        position: relative;
+        left: 9rem;
+        top: 6rem;
+        margin-bottom: 20px;
+    }
+
+    .amazing-image img{
+        width: 100px
+    }
+
+    .Eco-contain h2{
+        width: 100%;
+    }
+
+    .itam {
+        flex-direction: column;
+        width: 50%;
+        text-align: center;
+    }
+
+    .choose-contain {
+        text-align: center;
+    }
+
+    .choose-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .choose-card {
+        text-align: center;
+    }
+
+    .journey-contain{
+        flex-direction: column;
+    }
+
+    .header h3{
+        width: 100%;
+        text-align: center;
+    }
+
+    .text-btn{  
+        width: 100%;
+        text-align: center;
+        margin-top: 0;
+        align-items: center;
+    }
+
+    .journey-images{
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .power-main{
+        flex-direction: column;
+    }
+
+    .power-text p{
+        text-align: center;
+        width: 100%;
+        margin: 0;
+    }
+    
+    .power-cards{
+        gap: 30px;
+    }
+
+    .power-card p{
+        width: 23vw;
+    }
+
+    .header-main{
+        align-items: center;
+        width: 100%;
+    }
+
+    .heading-area h3{
+        text-align: center;
+        width: 100%;
+    }
+
+    .customer-image img{
+        width: 50vw;
+    }
+
+    .customer-main{
+        flex-direction: column-reverse;
+        align-items: center;
+        gap: 55px;
+    }
+
+    .customer-contain img{
+        width: 25px;
+    }
+
+    .customer-contain p{
+        text-align: center;
+        font-size: 1.2rem;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .reserve-area {
+        margin-top: -40px;
+        flex-direction: column;
+    }
+
+    .reserve-header{
+       align-items: center;
+       gap: 10px;
+    }
+
+    .reserve-right-area h2{
+        text-align: center;
+    }
+
+    .operation-area {
+        text-align: center;
+        width: 30%;
+    }
+
+    .hours-area{
+        text-align: center;
+        width: 30%;
+    }
+
+    .operation-area img{
+        width: 30px;
+        margin-right: 80px;
+    }
+
+    .reserve-left-area p{
+        text-align: center;
+        width: 100%;
+    }
+
+    form{
+        flex-flow:wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .footer-area{
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .footer-main{
+       align-items: center;
+       gap: 20px;
+    }
+
+    .footer-main p{
+        text-align: center;
+        font-size: 1.2rem;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:565px){
+    h1{
+        font-size: 2rem;
+    }
+
+    h2{
+        font-size: 1.5rem;
+    }
+
+    h3{
+        font-size: 1rem;
+    }
+
+    .amazing-min-contains{
+        flex-direction: column;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .min-contain{
+        width: 55%;
+    }
+    
+    .amazing-back-img{
+        background-size: contain;
+        width: 200px;
+    }
+
+    .amazing-image{
+        position: relative;
+        left: 6rem;
+        top: 5rem;
+    }
+
+    .amazing-image img{
+        width: 80px;
+    }
+
+    .power-card p{
+        width: 40vw;
+    }
+
+    .reserve-area{
+        gap: 40px;
+    }
+
+    .contain-reserve{
+        flex-direction: column;
+    }
+
+    .operation-area{
+        margin-bottom: 10px;
+        width: 60%;
+    }
+    
+    .hours-area{
+        width: 60%;
+    }
+
+    .footer-itam-main{
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+    
+    .customer-image img{
+        width: 100%;
+    }
+
+    .getting-itam ul{
+        align-items: center;
+    }
+
+    .policy-itam {
+        align-items: center;
+    }
+
+    .policy-itam ul{
+        align-items: center;
+    }
+
+    .follow-area{
+        align-items: center;
+    }
+}
+
+@media screen and (max-width:414px) {
+    h1{
+        font-size: 1.7rem;
+    }
+
+    h2{
+        font-size: 1.3rem;
+    }
+
+    h3{
+        font-size: 1rem;
+    }
+
+    .button{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    input{
+        width: 100%;
+    }
+    
+    #btn{
+        width: 100%;
+    }
+
+    .power-header h3{
+        font-size: 25px;
+    }
+}
+
+@media screen and (max-width:346px){
+    .btn{
+        width: 100%;
+        text-align: center;
+    }
+
+    .images {
+        margin-top: -10px;
+        gap: 20px;
+    }
+
+    .images img{
+        width: 100%;
+    }
+
+    .min-contain{
+        width: 80%;
+    }
+
+    .amazing-back-img{
+        background-size: contain;
+        width: 100%;
+    }
+
+    .amazing-image{
+        position: relative;
+        top: 10rem;
+        left: 7.5rem;
+    }
+
+    .itam{
+        width: 100%;
+    }
+
+    .choose-main {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .choose-cards {
+        width: 100%;
+        align-items: center;
+    }
+
+    .choose-card img{
+        width: 100%;
+    }
+
+    .choose-card p{
+        width: 100%;
+    }
+
+    .power-header h3{
+        font-size: 23px;
+    }
+
+    .power-header img{
+       width: 50px;
+    }
+
+    .heading-area h3{
+        font-size: 23px;
+    }
+}

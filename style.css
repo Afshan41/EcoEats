@@ -20,7 +20,7 @@
     max-width: 1180px;
     margin-inline: auto;
     padding: var(--padding-inline-section);
-    overflow: hidden;
+    overflow-x: hidden;
 }
 
 .flex{
@@ -28,10 +28,14 @@
     align-items: center;
 }
 
+html{
+    overflow-x: hidden !important;
+}
+
 body{
     font-family: "Quicksand", sans-serif;
     text-transform: capitalize;
-    overflow-x: hidden;
+    width: 100%;
 }
 
 h1{

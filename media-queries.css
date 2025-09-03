@@ -352,6 +352,9 @@
 }
 
 @media screen and (max-width:346px){
+    body{
+        overflow-x: hidden !important;
+    }
     .btn{
         width: 100%;
         text-align: center;

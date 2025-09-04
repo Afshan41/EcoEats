@@ -415,6 +415,7 @@ section{
     gap: 20px;
     border: .1px solid grey;
     border-radius: 30px;
+    overflow: hidden !important;
     transition: all ease-in-out 1s !important;
 }
 
